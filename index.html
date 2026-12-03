@@ -157,27 +157,38 @@ button:hover{border-color:var(--dk)}button.on,.pill.on{background:var(--dk);colo
 .hb{width:34px;height:34px;padding:0;border-radius:50%;flex:none}.hb.on{background:var(--c2);border-color:var(--c2);color:#fff}
 @media(max-width:800px){
   html,body{overflow-x:hidden;max-width:100vw}
-  body{padding:10px 10px 84px;height:auto;min-height:100vh}
-  .app{flex-direction:column;gap:10px;height:auto}
-  .sb{width:100%;padding:12px;border:1px solid var(--edge);border-radius:18px;gap:6px}
-  #nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+  body{padding:8px 8px 96px;height:auto;min-height:100vh}
+  .app{flex-direction:column;gap:8px;height:auto}
+  .sb{width:100%;padding:10px;border:1px solid var(--edge);border-radius:16px;gap:5px}
+  #nav{display:flex;gap:5px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
   #nav::-webkit-scrollbar{display:none}
-  #nav button{width:auto;flex:none;padding:7px 11px;white-space:nowrap;font-size:13px}
+  #nav button{width:auto;flex:none;padding:6px 10px;white-space:nowrap;font-size:12px}
   #nav2{display:flex;flex-wrap:wrap;gap:4px}
-  #nav2 button{width:auto;padding:5px 10px;font-size:12px}
-  .qn textarea{height:64px}
-  #main{width:100%;padding:14px;border-radius:18px;overflow:visible}
-  .wk{flex-direction:column;gap:14px;height:auto}
-  .col{width:100%;overflow:visible}
-  .cl{width:100%}
-  .gd{grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;grid-auto-rows:minmax(56px,auto)}
-  .cell{padding:3px;border-radius:8px}
-  .chip{font-size:10px;padding:0 4px}
+  #nav2 button{width:auto;padding:4px 8px;font-size:12px}
+  .qn textarea{height:54px}
+  #main{width:100%;padding:10px;border-radius:16px;overflow:visible;height:auto;flex:none}
+  .wk{display:flex;flex-direction:column;gap:12px;height:auto}
+  .col{width:100%;overflow:visible;flex:none}
+  .grp{margin:8px 0;padding:8px 10px}
+  .cl{width:100%;flex:none;display:block}
+  .bar{gap:5px;margin-bottom:8px}
+  .bar h2{font-size:18px;width:100%;margin:0 0 4px}
+  .pill{padding:3px 10px;font-size:12px}
+  .gd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;grid-auto-rows:minmax(48px,auto)}
+  .gd>b{font-size:10px}
+  .cell{padding:2px;border-radius:6px;min-height:48px}
+  .cell>span{min-width:18px;height:18px;line-height:18px;font-size:11px}
+  .chip{font-size:9px;padding:0 3px;line-height:1.3}
+  .cell em{font-size:9px}
+  .pj{min-height:420px;padding-bottom:68px}
+  .pc{width:155px;padding:7px 10px;font-size:12px}
+  .pf{bottom:10px;width:min(420px,94%)}
   .big{height:55vh}
-  .cvn{min-width:72px;max-width:110px;font-size:11px}
+  .cvn{min-width:68px;max-width:104px;font-size:11px}
   .rs{max-width:calc(100% - 36px);top:64px}
-  #dock{bottom:10px;padding:5px 6px}
-  #dock button{padding:6px 8px;font-size:12px}
+  #dock{left:8px;right:8px;bottom:8px;transform:none;max-width:none;flex-wrap:wrap;justify-content:center;gap:4px;padding:6px;border-radius:16px}
+  .dg{border-right:0;padding:0 2px;gap:2px;flex-wrap:wrap;justify-content:center}
+  #dock button{padding:5px 7px;font-size:11px}
 }
 </style>
 </head>
